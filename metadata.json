@@ -1,0 +1,9 @@
+{
+  "name": "BahiaVibe Premium - Cloudflare Edition",
+  "description": "Plataforma de luxo para Bahia 2026 otimizada para Edge Computing via Cloudflare.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
